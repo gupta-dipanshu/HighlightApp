@@ -1,0 +1,710 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		9A4375482F2FDED6000B299C /* Auth in Frameworks */ = {isa = PBXBuildFile; productRef = 9A4375472F2FDED6000B299C /* Auth */; };
+		9A43754A2F2FDED6000B299C /* Functions in Frameworks */ = {isa = PBXBuildFile; productRef = 9A4375492F2FDED6000B299C /* Functions */; };
+		9A43754C2F2FDED6000B299C /* PostgREST in Frameworks */ = {isa = PBXBuildFile; productRef = 9A43754B2F2FDED6000B299C /* PostgREST */; };
+		9A43754E2F2FDED6000B299C /* Realtime in Frameworks */ = {isa = PBXBuildFile; productRef = 9A43754D2F2FDED6000B299C /* Realtime */; };
+		9A4375502F2FDED6000B299C /* Storage in Frameworks */ = {isa = PBXBuildFile; productRef = 9A43754F2F2FDED6000B299C /* Storage */; };
+		9A4375522F2FDED6000B299C /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 9A4375512F2FDED6000B299C /* Supabase */; };
+		9A4375542F2FDF8D000B299C /* Auth in Frameworks */ = {isa = PBXBuildFile; productRef = 9A4375532F2FDF8D000B299C /* Auth */; };
+		9A4375562F2FDF8D000B299C /* Functions in Frameworks */ = {isa = PBXBuildFile; productRef = 9A4375552F2FDF8D000B299C /* Functions */; };
+		9A4375582F2FDF8D000B299C /* PostgREST in Frameworks */ = {isa = PBXBuildFile; productRef = 9A4375572F2FDF8D000B299C /* PostgREST */; };
+		9A43755A2F2FDF8D000B299C /* Realtime in Frameworks */ = {isa = PBXBuildFile; productRef = 9A4375592F2FDF8D000B299C /* Realtime */; };
+		9A43755C2F2FDF8D000B299C /* Storage in Frameworks */ = {isa = PBXBuildFile; productRef = 9A43755B2F2FDF8D000B299C /* Storage */; };
+		9A43755E2F2FDF8D000B299C /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 9A43755D2F2FDF8D000B299C /* Supabase */; };
+		APP001 /* HighlightApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC001 /* HighlightApp.swift */; };
+		APP002 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC002 /* Theme.swift */; };
+		APP003 /* Highlight.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC003 /* Highlight.swift */; };
+		APP004 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC004 /* MainTabView.swift */; };
+		APP005 /* HighlightListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC005 /* HighlightListView.swift */; };
+		APP006 /* HighlightDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC006 /* HighlightDetailView.swift */; };
+		APP007 /* ReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC007 /* ReviewView.swift */; };
+		APP008 /* AddHighlightView.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC008 /* AddHighlightView.swift */; };
+		APP009 /* ImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC009 /* ImportView.swift */; };
+		APP010 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC010 /* SettingsView.swift */; };
+		APP011 /* KindleParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC011 /* KindleParser.swift */; };
+		APP012 /* SpacedRepetition.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC012 /* SpacedRepetition.swift */; };
+		APP013 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC013 /* NotificationService.swift */; };
+		APP014 /* ShareExtensionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC014 /* ShareExtensionService.swift */; };
+		APP015 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = RES001 /* Assets.xcassets */; };
+		APP016 /* ReadwiseParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC015 /* ReadwiseParser.swift */; };
+		APP017 /* SupabaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC016 /* SupabaseService.swift */; };
+		APP018 /* SyncManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC017 /* SyncManager.swift */; };
+		APP019 /* ReviewStats.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC018 /* ReviewStats.swift */; };
+		APP020 /* FavoriteSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = SRC019 /* FavoriteSource.swift */; };
+		EXT001 /* ShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = EXTSRC001 /* ShareViewController.swift */; };
+		EXT002 /* ShareExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = EXT_PRODUCT /* ShareExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		PROXY001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = PROJ001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EXT_TARGET;
+			remoteInfo = ShareExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		EMBED001 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				EXT002 /* ShareExtension.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		APP_PRODUCT /* HighlightApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HighlightApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EXTSRC001 /* ShareViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareViewController.swift; sourceTree = "<group>"; };
+		EXTSRC002 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		EXT_PRODUCT /* ShareExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ShareExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		RES001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		SRC001 /* HighlightApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HighlightApp.swift; sourceTree = "<group>"; };
+		SRC002 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		SRC003 /* Highlight.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Highlight.swift; sourceTree = "<group>"; };
+		SRC004 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		SRC005 /* HighlightListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HighlightListView.swift; sourceTree = "<group>"; };
+		SRC006 /* HighlightDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HighlightDetailView.swift; sourceTree = "<group>"; };
+		SRC007 /* ReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewView.swift; sourceTree = "<group>"; };
+		SRC008 /* AddHighlightView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddHighlightView.swift; sourceTree = "<group>"; };
+		SRC009 /* ImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportView.swift; sourceTree = "<group>"; };
+		SRC010 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		SRC011 /* KindleParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KindleParser.swift; sourceTree = "<group>"; };
+		SRC012 /* SpacedRepetition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpacedRepetition.swift; sourceTree = "<group>"; };
+		SRC013 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		SRC014 /* ShareExtensionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareExtensionService.swift; sourceTree = "<group>"; };
+		SRC015 /* ReadwiseParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadwiseParser.swift; sourceTree = "<group>"; };
+		SRC016 /* SupabaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseService.swift; sourceTree = "<group>"; };
+		SRC017 /* SyncManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncManager.swift; sourceTree = "<group>"; };
+		SRC018 /* ReviewStats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewStats.swift; sourceTree = "<group>"; };
+		SRC019 /* FavoriteSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteSource.swift; sourceTree = "<group>"; };
+		CFG001 /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FRMWK001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9A4375582F2FDF8D000B299C /* PostgREST in Frameworks */,
+				9A4375562F2FDF8D000B299C /* Functions in Frameworks */,
+				9A43755E2F2FDF8D000B299C /* Supabase in Frameworks */,
+				9A4375542F2FDF8D000B299C /* Auth in Frameworks */,
+				9A43755C2F2FDF8D000B299C /* Storage in Frameworks */,
+				9A43755A2F2FDF8D000B299C /* Realtime in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FRMWK002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9A43754C2F2FDED6000B299C /* PostgREST in Frameworks */,
+				9A43754A2F2FDED6000B299C /* Functions in Frameworks */,
+				9A4375522F2FDED6000B299C /* Supabase in Frameworks */,
+				9A4375482F2FDED6000B299C /* Auth in Frameworks */,
+				9A4375502F2FDED6000B299C /* Storage in Frameworks */,
+				9A43754E2F2FDED6000B299C /* Realtime in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9A4375462F2FDED6000B299C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		GRP_APP /* HighlightApp */ = {
+			isa = PBXGroup;
+			children = (
+				GRP_APP_ENTRY /* App */,
+				GRP_MODELS /* Models */,
+				GRP_VIEWS /* Views */,
+				GRP_SERVICES /* Services */,
+				GRP_RESOURCES /* Resources */,
+			);
+			path = HighlightApp;
+			sourceTree = "<group>";
+		};
+		GRP_APP_ENTRY /* App */ = {
+			isa = PBXGroup;
+			children = (
+				SRC001 /* HighlightApp.swift */,
+				SRC002 /* Theme.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		GRP_EXT /* ShareExtension */ = {
+			isa = PBXGroup;
+			children = (
+				EXTSRC001 /* ShareViewController.swift */,
+				EXTSRC002 /* Info.plist */,
+			);
+			path = ShareExtension;
+			sourceTree = "<group>";
+		};
+		GRP_MODELS /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				SRC003 /* Highlight.swift */,
+				SRC018 /* ReviewStats.swift */,
+				SRC019 /* FavoriteSource.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		GRP_PRODUCTS /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				APP_PRODUCT /* HighlightApp.app */,
+				EXT_PRODUCT /* ShareExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		GRP_RESOURCES /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				RES001 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		GRP_SERVICES /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				SRC011 /* KindleParser.swift */,
+				SRC015 /* ReadwiseParser.swift */,
+				SRC012 /* SpacedRepetition.swift */,
+				SRC013 /* NotificationService.swift */,
+				SRC014 /* ShareExtensionService.swift */,
+				SRC016 /* SupabaseService.swift */,
+				SRC017 /* SyncManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		GRP_VIEWS /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				SRC004 /* MainTabView.swift */,
+				SRC005 /* HighlightListView.swift */,
+				SRC006 /* HighlightDetailView.swift */,
+				SRC007 /* ReviewView.swift */,
+				SRC008 /* AddHighlightView.swift */,
+				SRC009 /* ImportView.swift */,
+				SRC010 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		ROOT = {
+			isa = PBXGroup;
+			children = (
+				CFG001 /* Config.xcconfig */,
+				GRP_APP /* HighlightApp */,
+				GRP_EXT /* ShareExtension */,
+				9A4375462F2FDED6000B299C /* Frameworks */,
+				GRP_PRODUCTS /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		APP_TARGET /* HighlightApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = APP_CONFIGS /* Build configuration list for PBXNativeTarget "HighlightApp" */;
+			buildPhases = (
+				SOURCES001 /* Sources */,
+				FRMWK001 /* Frameworks */,
+				RES_PHASE /* Resources */,
+				EMBED001 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DEP001 /* PBXTargetDependency */,
+			);
+			name = HighlightApp;
+			productName = HighlightApp;
+			productReference = APP_PRODUCT /* HighlightApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EXT_TARGET /* ShareExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EXT_CONFIGS /* Build configuration list for PBXNativeTarget "ShareExtension" */;
+			buildPhases = (
+				SOURCES002 /* Sources */,
+				FRMWK002 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ShareExtension;
+			productName = ShareExtension;
+			productReference = EXT_PRODUCT /* ShareExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PROJ001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					APP_TARGET = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					EXT_TARGET = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = PROJ_CONFIGS /* Build configuration list for PBXProject "HighlightApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ROOT;
+			packageReferences = (
+				9A4375452F2FDE30000B299C /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
+			productRefGroup = GRP_PRODUCTS /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				APP_TARGET /* HighlightApp */,
+				EXT_TARGET /* ShareExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		RES_PHASE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				APP015 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		SOURCES001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				APP001 /* HighlightApp.swift in Sources */,
+				APP002 /* Theme.swift in Sources */,
+				APP003 /* Highlight.swift in Sources */,
+				APP004 /* MainTabView.swift in Sources */,
+				APP005 /* HighlightListView.swift in Sources */,
+				APP006 /* HighlightDetailView.swift in Sources */,
+				APP007 /* ReviewView.swift in Sources */,
+				APP008 /* AddHighlightView.swift in Sources */,
+				APP009 /* ImportView.swift in Sources */,
+				APP010 /* SettingsView.swift in Sources */,
+				APP011 /* KindleParser.swift in Sources */,
+				APP016 /* ReadwiseParser.swift in Sources */,
+				APP017 /* SupabaseService.swift in Sources */,
+				APP018 /* SyncManager.swift in Sources */,
+				APP012 /* SpacedRepetition.swift in Sources */,
+				APP013 /* NotificationService.swift in Sources */,
+				APP014 /* ShareExtensionService.swift in Sources */,
+				APP019 /* ReviewStats.swift in Sources */,
+				APP020 /* FavoriteSource.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		SOURCES002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EXT001 /* ShareViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DEP001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EXT_TARGET /* ShareExtension */;
+			targetProxy = PROXY001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		APP_DEBUG /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = CFG001 /* Config.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = HighlightApp/HighlightApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Highlights;
+				INFOPLIST_KEY_SUPABASE_URL = "$(SUPABASE_URL)";
+				INFOPLIST_KEY_SUPABASE_ANON_KEY = "$(SUPABASE_ANON_KEY)";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dipanshugupta.highlights;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		APP_RELEASE /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = CFG001 /* Config.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = HighlightApp/HighlightApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Highlights;
+				INFOPLIST_KEY_SUPABASE_URL = "$(SUPABASE_URL)";
+				INFOPLIST_KEY_SUPABASE_ANON_KEY = "$(SUPABASE_ANON_KEY)";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dipanshugupta.highlights;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EXT_DEBUG /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ShareExtension/ShareExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ShareExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Save Highlight";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dipanshugupta.highlights.ShareExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EXT_RELEASE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ShareExtension/ShareExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ShareExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Save Highlight";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dipanshugupta.highlights.ShareExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		PROJ_DEBUG /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		PROJ_RELEASE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		APP_CONFIGS /* Build configuration list for PBXNativeTarget "HighlightApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				APP_DEBUG /* Debug */,
+				APP_RELEASE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EXT_CONFIGS /* Build configuration list for PBXNativeTarget "ShareExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EXT_DEBUG /* Debug */,
+				EXT_RELEASE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		PROJ_CONFIGS /* Build configuration list for PBXProject "HighlightApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				PROJ_DEBUG /* Debug */,
+				PROJ_RELEASE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		9A4375452F2FDE30000B299C /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9A4375472F2FDED6000B299C /* Auth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9A4375452F2FDE30000B299C /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Auth;
+		};
+		9A4375492F2FDED6000B299C /* Functions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9A4375452F2FDE30000B299C /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Functions;
+		};
+		9A43754B2F2FDED6000B299C /* PostgREST */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9A4375452F2FDE30000B299C /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = PostgREST;
+		};
+		9A43754D2F2FDED6000B299C /* Realtime */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9A4375452F2FDE30000B299C /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Realtime;
+		};
+		9A43754F2F2FDED6000B299C /* Storage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9A4375452F2FDE30000B299C /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Storage;
+		};
+		9A4375512F2FDED6000B299C /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9A4375452F2FDE30000B299C /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+		9A4375532F2FDF8D000B299C /* Auth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9A4375452F2FDE30000B299C /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Auth;
+		};
+		9A4375552F2FDF8D000B299C /* Functions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9A4375452F2FDE30000B299C /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Functions;
+		};
+		9A4375572F2FDF8D000B299C /* PostgREST */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9A4375452F2FDE30000B299C /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = PostgREST;
+		};
+		9A4375592F2FDF8D000B299C /* Realtime */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9A4375452F2FDE30000B299C /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Realtime;
+		};
+		9A43755B2F2FDF8D000B299C /* Storage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9A4375452F2FDE30000B299C /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Storage;
+		};
+		9A43755D2F2FDF8D000B299C /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9A4375452F2FDE30000B299C /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = PROJ001 /* Project object */;
+}
